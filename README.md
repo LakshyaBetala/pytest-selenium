@@ -2,6 +2,8 @@
 
 > A scalable UI test automation framework targeting the demo e-commerce site [Sauce Demo](https://www.saucedemo.com), designed for **SDET workflows** with reporting, CI/CD, and parallel execution.
 
+**On this page** · [Highlights](#-highlights) · [Project Structure](#-project-structure) · [Quick Start](#-quick-start) · [Test Coverage](#-test-coverage) · [Reports](#-reports)
+
 ## ✨ Highlights
 - **Tech**: Python, Selenium WebDriver, PyTest, Page Object Model (POM), Allure Reports
 - **CI/CD**: Jenkins pipeline & GitHub Actions workflows
